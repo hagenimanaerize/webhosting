@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coda Master | Developer Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f2027;
+    color:white;
+}
+
+/* ===== NAVBAR ===== */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    position:fixed;
+    width:100%;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:#00ffff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00ffff;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.hero h1{
+    font-size:60px;
+    color:#00ffff;
+}
+
+.hero p{
+    font-size:22px;
+    margin:20px 0;
+    max-width:600px;
+}
+
+.hero button{
+    padding:12px 30px;
+    border:none;
+    background:#00ffff;
+    color:black;
+    font-weight:bold;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    background:white;
+}
+
+/* ===== ABOUT ===== */
+
+section{
+    padding:100px 80px;
+}
+
+.section-title{
+    font-size:36px;
+    margin-bottom:30px;
+    color:#00ffff;
+}
+
+.about p{
+    max-width:700px;
+    line-height:1.6;
+}
+
+/* ===== SKILLS ===== */
+
+.skills-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.skill{
+    background:#203a43;
+    padding:20px;
+    border-radius:10px;
+    width:200px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:#00ffff;
+    color:black;
+}
+
+/* ===== PROJECTS ===== */
+
+.projects{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    background:#203a43;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    background:#00ffff;
+    color:black;
+}
+
+/* ===== CONTACT ===== */
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:5px;
+}
+
+.contact button{
+    padding:12px 25px;
+    border:none;
+    background:#00ffff;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:20px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+    margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Coda Master</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Coda Master</h1>
+    <p>Full Stack Developer & Cybersecurity Enthusiast passionate about building secure, modern and powerful digital solutions.</p>
+    <button>View My Work</button>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am a passionate developer who loves coding, cybersecurity, and ethical hacking.
+        I enjoy building websites, applications, and learning how systems work securely.
+        My goal is to become a professional software engineer and cybersecurity expert.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Cybersecurity</div>
+        <div class="skill">Linux</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio website built with HTML & CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Security Lab</h3>
+            <p>Practice environment for ethical hacking and cybersecurity testing.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Web App UI</h3>
+            <p>Modern user interface design for web applications.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+</section>
+
+<footer>
+    © 2026 Coda Master | Developer Portfolio
+</footer>
+
+</body>
+</html>
